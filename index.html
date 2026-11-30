@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CLAPS</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23111014'/%3E%3Cpath d='M15 6A10 10 0 0 0 15 26Z' fill='%23ffffff'/%3E%3Cpath d='M15 6h2.5v2.5H15zm0 2.5h5V11h-5zm0 2.5h9v2.5h-9zm2.5 2.5H20V16h-2.5zM15 16h2.5v2.5H15zm0 2.5h9V21h-9zm0 2.5h5v2.5h-5zm0 2.5h2.5V26H15z' fill='%23d896c1'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#showcase" class="brand-logo" aria-label="Beranda">
+        <img src="gemini-svg (9).svg" alt="Brand Logo" class="brand-logo-img" />
+      </a>
+
+      <nav class="nav-links">
+        <a href="#showcase">New Release</a>
+        <a href="#detail">Detail & Material</a>
+        <a href="#koleksi">Katalog</a>
+        <a href="#ukuran">Panduan Ukuran</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div id="authNavArea">
+          <button class="auth-trigger" id="openAuthBtn">Masuk</button>
+        </div>
+
+        <button class="cart-trigger" id="openCartBtn" aria-label="Buka Keranjang">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span>Tas (<span id="cartCount">0</span>)</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- SECTION 1: HERO SHOWCASE SLIDER -->
+  <section class="slider-main" id="showcase">
+    <div class="bg-overlay active" style="background: radial-gradient(circle at 72% 50%, #43464b 0%, #141518 100%);"></div>
+    <div class="bg-overlay" style="background: radial-gradient(circle at 72% 50%, #4d5057 0%, #16171a 100%);"></div>
+    <div class="bg-overlay" style="background: radial-gradient(circle at 72% 50%, #3d3e42 0%, #121214 100%);"></div>
+    <div class="bg-overlay" style="background: radial-gradient(circle at 72% 50%, #593840 0%, #181113 100%);"></div>
+    <div class="bg-overlay" style="background: radial-gradient(circle at 72% 50%, #4a3b47 0%, #141216 100%);"></div>
+
+    <!-- Konten Kiri -->
+    <div class="container">
+      <div class="badge-row">
+        <div class="drop-badge" id="product-badge">DROP 02 • ARTIKEL 01</div>
+        <span class="slide-counter" id="slideCounter">01 / 05</span>
+      </div>
+
+      <div class="content-wrapper" id="product-info">
+        <h1 class="heading-style-2" id="product-title">Acid-Wash Balaclava<br>Half-Zip Hoodie.</h1>
+        <p id="product-desc">
+          Hoodie pullover berpotongan boxy dengan penutup kepala balaclava terintegrasi, 
+          resleting setengah dada, jahitan piping kontur, dan saku samping ber-rivet logam.
+        </p>
+        <div class="price" id="product-price">Rp 749.000</div>
+      </div>
+
+      <div class="hero-actions">
+        <button class="btn-primary" id="heroAddToCart">+ Tambah ke Tas</button>
+        <a href="#koleksi" class="btn-secondary">Lihat Semua Katalog</a>
+      </div>
+
+      <div class="hero-bottom-bar">
+        <div class="slider-nav">
+          <button id="prevBtn" aria-label="Sebelumnya">&#8592;</button>
+          <button id="nextBtn" aria-label="Berikutnya">&#8594;</button>
+        </div>
+
+        <div class="social-icons">
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <a href="#" aria-label="Twitter">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Konten Kanan -->
+    <div class="slider-images" id="slider-images">
+      <img class="active" src="hoodie-new-1.png" alt="Acid-Wash Balaclava Hoodie" />
+      <img class="next" src="hoodie-new-2.png" alt="Sculpted Elbow-Pad Hoodie" />
+      <img src="hoodie-new-3.png" alt="Sherpa Patchwork Zip Hoodie" />
+      <img src="hoodie-new-4.png" alt="Washed Rose Seam Hoodie" />
+      <img class="blend-black" src="hoodie.png" alt="Sculpted Color-Block Puff Hoodie" />
+    </div>
+  </section>
+
+  <!-- RUNNING MARQUEE -->
+  <div class="marquee-bar">
+    <div class="marquee-track">
+      <span>DROP 02 NEW RELEASE AVAILABLE NOW</span>
+      <span>•</span>
+      <span>480 GSM HEAVYWEIGHT COTTON</span>
+      <span>•</span>
+      <span>ARCHITECTURAL CROPPED & BOXY FIT</span>
+      <span>•</span>
+      <span>LIMITED ARTICLE PRODUCTION</span>
+      <span>•</span>
+      <span>GRATIS ONGKIR SELURUH INDONESIA</span>
+      <span>•</span>
+      <span>DROP 02 NEW RELEASE AVAILABLE NOW</span>
+      <span>•</span>
+      <span>480 GSM HEAVYWEIGHT COTTON</span>
+      <span>•</span>
+      <span>ARCHITECTURAL CROPPED & BOXY FIT</span>
+      <span>•</span>
+      <span>LIMITED ARTICLE PRODUCTION</span>
+      <span>•</span>
+      <span>GRATIS ONGKIR SELURUH INDONESIA</span>
+      <span>•</span>
+    </div>
+  </div>
+
+  <!-- SECTION 2: DETAIL & ANATOMI HOODIE -->
+  <section class="section-block" id="detail">
+    <div class="page-container">
+      <div class="section-header">
+        <span class="section-tag">CRAFTSMANSHIP</span>
+        <h2>Dirancang dengan Presisi Struktural</h2>
+        <p>Setiap jahitan dan tekstur dikembangkan menggunakan simulasi garmen 3D untuk menghasilkan siluet yang kokoh namun tetap nyaman dipakai harian.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-num">01</div>
+          <h3>Sculpted Two-Tone Panel</h3>
+          <p>Potongan panel lengkung kontras yang membingkai bagian torso, memberikan efek visual berlapis yang modern.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-num">02</div>
+          <h3>3D Puff Embossed Logo</h3>
+          <p>Tipografi timbul berdensitas tinggi di bagian dada dengan hasil akhir matte-gloss yang tahan cuci dan tidak retak.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-num">03</div>
+          <h3>Tactile Surface Details</h3>
+          <p>Eksplorasi tekstur panel sherpa, rivet logam, hingga micro-studs simetris pada setiap edisi rilis.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-num">04</div>
+          <h3>Architectural Hoods</h3>
+          <p>Konstruksi tudung dua lapis hingga potongan balaclava terintegrasi yang membingkai leher dengan rapi.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: KOLEKSI KATALOG (DROP 02 & DROP 01 — DINAMIS DENGAN INFO STOK & JUMLAH) -->
+  <section class="section-block section-dark" id="koleksi">
+    <div class="page-container">
+      <div class="section-header">
+        <span class="section-tag">CATALOG</span>
+        <h2>Koleksi Rilis Terbaru & Arsip</h2>
+        <p>Pilih ukuran dan jumlah pesanan sesuai ketersediaan stok langsung dari katalog.</p>
+      </div>
+
+      <!-- SUB-SECTION: DROP 02 -->
+      <div class="catalog-drop-group">
+        <div class="drop-group-header">
+          <div>
+            <span class="drop-pill new">NEW RELEASE</span>
+            <h3>Drop 02 — Avant-Garde Series</h3>
+          </div>
+          <span class="drop-count" id="drop02Count">4 Artikel</span>
+        </div>
+
+        <div class="catalog-grid" id="drop02Grid"></div>
+      </div>
+
+      <hr class="drop-divider" />
+
+      <!-- SUB-SECTION: DROP 01 -->
+      <div class="catalog-drop-group">
+        <div class="drop-group-header">
+          <div>
+            <span class="drop-pill">ARCHIVE</span>
+            <h3>Drop 01 — Sculpted Puff Series</h3>
+          </div>
+          <span class="drop-count" id="drop01Count">4 Varian Warna</span>
+        </div>
+
+        <div class="catalog-grid" id="drop01Grid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: PANDUAN UKURAN -->
+  <section class="section-block" id="ukuran">
+    <div class="page-container">
+      <div class="size-layout">
+        <div class="size-info">
+          <span class="section-tag">FIT & SIZING</span>
+          <h2>Potongan Boxy Oversized</h2>
+          <p>Hoodie ini memiliki siluet bahu turun (<em>drop-shoulder</em>) dengan panjang badan sedikit <em>cropped</em> di atas pinggul. Pilih ukuran normal untuk tampilan <em>boxy</em> pas, atau naik 1 ukuran untuk efek lebih <em>baggy</em>.</p>
+          <ul class="care-list">
+            <li>100% Organic Heavy French Terry (480 GSM)</li>
+            <li>Cuci dengan air dingin dalam posisi terbalik</li>
+            <li>Jangan menyetrika langsung pada bagian grafis 3D</li>
+          </ul>
+        </div>
+
+        <div class="size-table-wrap">
+          <table class="size-table">
+            <thead>
+              <tr>
+                <th>Ukuran</th>
+                <th>Lebar Dada (cm)</th>
+                <th>Panjang Badan (cm)</th>
+                <th>Panjang Lengan (cm)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>S</strong></td>
+                <td>58</td>
+                <td>64</td>
+                <td>59</td>
+              </tr>
+              <tr>
+                <td><strong>M</strong></td>
+                <td>61</td>
+                <td>66</td>
+                <td>61</td>
+              </tr>
+              <tr>
+                <td><strong>L</strong></td>
+                <td>64</td>
+                <td>68</td>
+                <td>63</td>
+              </tr>
+              <tr>
+                <td><strong>XL</strong></td>
+                <td>67</td>
+                <td>70</td>
+                <td>65</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="page-container footer-grid">
+      <div class="footer-brand">
+        <a href="#showcase" class="brand-logo" aria-label="Beranda">
+          <img src="gemini-svg (9).svg" alt="Brand Logo" class="brand-logo-img footer-logo-img" />
+        </a>
+        <p>Eksplorasi garmen kontemporer dengan pendekatan desain 3D dan material kelas berat pilihan.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Navigasi</h4>
+        <a href="#showcase">New Release</a>
+        <a href="#detail">Detail & Material</a>
+        <a href="#koleksi">Katalog Drop 02 & 01</a>
+        <a href="#ukuran">Panduan Ukuran</a>
+      </div>
+
+      <div class="footer-newsletter">
+        <h4>Akses Early Drop</h4>
+        <p>Dapatkan info rilis warna baru lebih awal.</p>
+        <form id="newsletterForm" class="newsletter-form">
+          <input type="email" placeholder="Masukkan email kamu..." required />
+          <button type="submit">Daftar</button>
+        </form>
+        <small id="newsletterMsg" class="newsletter-msg"></small>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Hak Cipta Dilindungi.</p>
+    </div>
+  </footer>
+
+  <!-- DRAWER KERANJANG BELANJA -->
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>Tas Belanja</h3>
+      <button id="closeCartBtn" aria-label="Tutup">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <p class="empty-cart">Tas belanja masih kosong.</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Total Estimasi</span>
+        <strong id="cartTotal">Rp 0</strong>
+      </div>
+      <button class="btn-primary full-width" id="checkoutBtn">Lanjut ke Pembayaran</button>
+    </div>
+  </aside>
+
+  <!-- MODAL LOGIN / DAFTAR AKUN -->
+  <div class="modal-backdrop" id="authBackdrop"></div>
+  <div class="modal-box" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
+    <button class="modal-close" id="closeAuthBtn" aria-label="Tutup">&times;</button>
+
+    <div class="auth-tabs">
+      <button type="button" class="auth-tab active" data-mode="login">Masuk</button>
+      <button type="button" class="auth-tab" data-mode="register">Daftar Akun</button>
+    </div>
+
+    <h3 id="authModalTitle">Masuk ke Akun</h3>
+    <p class="modal-sub" id="authModalSub">Akses riwayat pesanan dan proses checkout lebih cepat.</p>
+
+    <div class="auth-notice" id="authNotice" hidden>
+      Silakan masuk atau daftar akun terlebih dahulu untuk melanjutkan checkout.
+    </div>
+
+    <form id="authForm" class="modal-form">
+      <div class="form-group" id="nameFieldGroup" hidden>
+        <label for="authName">Nama Lengkap</label>
+        <input type="text" id="authName" placeholder="Masukkan nama lengkap" />
+      </div>
+
+      <div class="form-group">
+        <label for="authEmail">Email</label>
+        <input type="email" id="authEmail" placeholder="nama@email.com" required />
+      </div>
+
+      <div class="form-group">
+        <label for="authPassword">Kata Sandi</label>
+        <input type="password" id="authPassword" placeholder="Minimal 6 karakter" minlength="6" required />
+      </div>
+
+      <p class="form-error" id="authError"></p>
+      <button type="submit" class="btn-primary full-width" id="authSubmitBtn">Masuk Sekarang</button>
+    </form>
+  </div>
+
+  <!-- MODAL KONFIRMASI CHECKOUT + INFO REKENING + UPLOAD BUKTI BAYAR -->
+  <div class="modal-backdrop" id="checkoutBackdrop"></div>
+  <div class="modal-box modal-box-wide" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutModalTitle">
+    <button class="modal-close" id="closeCheckoutBtn" aria-label="Tutup">&times;</button>
+
+    <span class="section-tag">CHECKOUT & PEMBAYARAN</span>
+    <h3 id="checkoutModalTitle">Konfirmasi Pengiriman & Bayar</h3>
+    <p class="modal-sub" id="checkoutAccountInfo"></p>
+
+    <form id="checkoutForm" class="modal-form">
+      <div class="form-group">
+        <label for="shipPhone">Nomor WhatsApp</label>
+        <input type="tel" id="shipPhone" placeholder="08xxxxxxxxxx" required />
+      </div>
+
+      <div class="form-group">
+        <label for="shipAddress">Alamat Lengkap Pengiriman</label>
+        <textarea id="shipAddress" rows="2" placeholder="Nama jalan, nomor rumah, kecamatan, kota, kode pos" required></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="paymentMethod">Metode Pembayaran</label>
+        <select id="paymentMethod">
+          <option value="Transfer Bank (BCA / Mandiri / BNI)">Transfer Bank (BCA / Mandiri / BNI)</option>
+          <option value="QRIS Instan">QRIS Instan</option>
+          <option value="COD (Bayar di Tempat)">COD (Bayar di Tempat)</option>
+        </select>
+      </div>
+
+      <!-- INFO REKENING TUJUAN -->
+      <div class="bank-info-box" id="bankInfoBox">
+        <div class="bank-info-header">
+          <span>Rekening Tujuan Transfer</span>
+          <small>FIKRI</small>
+        </div>
+
+        <div class="bank-list" id="bankTransferList">
+          <div class="bank-row">
+            <div>
+              <span class="bank-name">BCA</span>
+              <strong class="bank-acc" id="acc-bca">8420918273</strong>
+            </div>
+            <button type="button" class="copy-acc-btn" data-copy="8420918273">Salin</button>
+          </div>
+
+          <div class="bank-row">
+            <div>
+              <span class="bank-name">MANDIRI</span>
+              <strong class="bank-acc" id="acc-mandiri">1390028471924</strong>
+            </div>
+            <button type="button" class="copy-acc-btn" data-copy="1390028471924">Salin</button>
+          </div>
+
+          <div class="bank-row">
+            <div>
+              <span class="bank-name">BNI</span>
+              <strong class="bank-acc" id="acc-bni">0829174829</strong>
+            </div>
+            <button type="button" class="copy-acc-btn" data-copy="0829174829">Salin</button>
+          </div>
+        </div>
+
+        <!-- QRIS BOX (MUNCUL SAAT PILIH QRIS) -->
+        <div class="qris-box" id="qrisBox" hidden>
+          <svg width="110" height="110" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="100" height="100" rx="8" fill="#ffffff"/>
+            <rect x="10" y="10" width="24" height="24" stroke="#111014" stroke-width="5"/>
+            <rect x="17" y="17" width="10" height="10" fill="#111014"/>
+            <rect x="66" y="10" width="24" height="24" stroke="#111014" stroke-width="5"/>
+            <rect x="73" y="17" width="10" height="10" fill="#111014"/>
+            <rect x="10" y="66" width="24" height="24" stroke="#111014" stroke-width="5"/>
+            <rect x="17" y="73" width="10" height="10" fill="#111014"/>
+            <path d="M44 12h8v14h-8zm0 24h14v8H44zm22 10h24v8H66zM44 54h12v12H44zm20 16h10v20H64zm16 8h10v12H80zM12 44h20v8H12z" fill="#111014"/>
+          </svg>
+          <div>
+            <strong>Scan QRIS Studio</strong>
+            <small>Mendukung GoPay, OVO, DANA, ShopeePay & Mobile Banking</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- UPLOAD BUKTI SUDAH BAYAR -->
+      <div class="form-group" id="proofUploadGroup">
+        <label for="paymentProofInput">Unggah Bukti Pembayaran (JPG / PNG) *</label>
+        <label class="file-upload-label" for="paymentProofInput">
+          <span id="proofFileName">Pilih foto / screenshot bukti transfer...</span>
+          <span class="upload-pill">Pilih File</span>
+        </label>
+        <input type="file" id="paymentProofInput" accept="image/*" hidden />
+
+        <div class="proof-preview-wrap" id="proofPreviewWrap" hidden>
+          <img id="proofPreviewImg" src="" alt="Preview Bukti Pembayaran" />
+          <button type="button" class="remove-proof-btn" id="removeProofBtn">Ganti Foto</button>
+        </div>
+      </div>
+
+      <div class="checkout-summary-box">
+        <div class="summary-line">
+          <span>Total Item</span>
+          <strong id="checkoutItemCount">0 pcs</strong>
+        </div>
+        <div class="summary-line">
+          <span>Ongkos Kirim</span>
+          <strong class="free-ship">GRATIS</strong>
+        </div>
+        <div class="summary-line total">
+          <span>Total yang Harus Dibayar</span>
+          <strong id="checkoutFinalTotal">Rp 0</strong>
+        </div>
+      </div>
+
+      <p class="form-error" id="checkoutError"></p>
+      <button type="submit" class="btn-primary full-width">Kirim Bukti & Buat Pesanan</button>
+    </form>
+  </div>
+  
+<!-- MODAL STATUS & RIWAYAT PESANAN USER -->
+  <div class="modal-backdrop" id="ordersBackdrop"></div>
+  <div class="modal-box orders-modal-box" id="ordersModal">
+    <button class="modal-close" id="closeOrdersBtn" aria-label="Tutup">&times;</button>
+    <span class="section-tag">LACAK STATUS</span>
+    <h3>Pesanan Saya</h3>
+    <p class="modal-sub" id="ordersAccountSubtitle">Pantau status verifikasi dan proses pesanan kamu.</p>
+
+    <div class="orders-toolbar">
+      <div class="orders-filter-pills" id="userOrderFilterPills">
+        <button type="button" class="order-filter-pill active" data-filter="ALL">Semua</button>
+        <button type="button" class="order-filter-pill" data-filter="ACTIVE">Sedang Berjalan</button>
+        <button type="button" class="order-filter-pill" data-filter="DONE">Selesai</button>
+      </div>
+      <button type="button" class="refresh-orders-btn" id="refreshUserOrdersBtn" title="Perbarui Status">&#8635; Refresh</button>
+    </div>
+
+    <div class="user-orders-list" id="userOrdersList"></div>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>
